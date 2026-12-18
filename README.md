@@ -2,4 +2,6 @@
 -
 My portswigger web application penetration testing reports
 
-# | Web Application Topics | Link
+| # | Web Application Topics | Link |
+|----|-----------------------|----|
+
